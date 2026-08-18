@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Power BI temporary files
+~$*.pbix
+*.tmp
+
+# Microsoft Office temporary files
+~$*
+
